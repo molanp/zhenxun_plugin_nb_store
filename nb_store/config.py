@@ -1,9 +1,19 @@
 from pathlib import Path
 
-PLUGIN_FLODER = Path() / "nonebot_plugins"
-PLUGIN_FLODER.mkdir(parents=True, exist_ok=True)
-
-PLUGIN_INDEX = "https://registry.nonebot.dev/plugins.json"
-"""nb插件列表"""
+LEGACY_PLUGIN_FOLDER = Path() / "nonebot_plugins"
+"""1.x 版本的插件安装目录"""
 
 LOG_COMMAND = "nb商店"
+
+ORDER_FIELDS = {
+    "time": "time",
+    "name": "name",
+    "author": "author",
+    "version": "version",
+    "project_link": "project_link",
+    "module_name": "module_name",
+}
+
+ANALYSIS_TIMEOUT = 600
+
+ANALYSIS_POLL_INTERVAL = 1
